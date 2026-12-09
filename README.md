@@ -28,12 +28,42 @@ I am particularly interested in using data to improve educational outcomes, stre
 | Research and feedback | Qualtrics, survey analysis, quantitative research |
 | Institutional systems | HubSpot CRM, Handshake |
 
-## Selected Research and Project Interests
+
+## Selected Research and Projects
 
 ### Predicting Student Success in Pharmacy Education
-Exploring how admissions and academic assessment data can help identify factors associated with pharmacy student success. Areas of work include exploratory analysis, predictive modeling, cross-validation, model evaluation, and responsible interpretation of results.
 
-[View the Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZTBiZjY3NWYtOTI0NS00ZDY1LTg4NWMtODczOGY3ZTUyYWNlIiwidCI6IjAyYWMwYzA3LWI3NWYtNDZiZi05YjEzLTM2MzBiYTk0YmI2OSIsImMiOjF9)
+*Howard University | Data Science and Applied Analytics Capstone*
+
+This research examines how admissions and academic assessment data can be leveraged to identify factors associated with pharmacy student academic success and evaluate the effectiveness of machine learning models in predicting academic outcomes.
+
+**Research and Analytical Components**
+
+- Data preparation and exploratory data analysis
+- Statistical hypothesis testing and correlation analysis
+- Machine learning and predictive modeling
+- Cross-validation and model performance evaluation
+- Health equity and educational opportunity
+- Interactive data visualization and storytelling
+
+**Technologies and Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Explore the Project**
+
+[![Capstone Portfolio](https://img.shields.io/badge/Capstone_Portfolio-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thomas-Spann/Data-Science-Capstone)
+
+[![Jupyter Notebooks](https://img.shields.io/badge/Jupyter_Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/Thomas-Spann/Data-Science-Capstone/tree/main/notebooks)
+
+[![Interactive Dashboard](https://img.shields.io/badge/Interactive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiZTBiZjY3NWYtOTI0NS00ZDY1LTg4NWMtODczOGY3ZTUyYWNlIiwidCI6IjAyYWMwYzA3LWI3NWYtNDZiZi05YjEzLTM2MzBiYTk0YmI2OSIsImMiOjF9)
+
+---
+
 ### Partnership and Community Engagement Analytics
 Developing analytical approaches and dashboards to assess institutional partnerships, community engagement activity, organizational outreach, and performance against strategic objectives.
 
